@@ -1,0 +1,16 @@
+# Bank Account System - Production Requirements
+# Core application uses only Python standard library (no external dependencies)
+
+# Development dependencies (optional, for testing only)
+pytest==7.4.3
+pytest-cov==4.1.0
+pytest-xdist==3.5.0
+
+# Code quality tools (optional)
+black==23.11.0
+flake8==6.1.0
+mypy==1.7.0
+isort==5.12.0
+
+# For colored console output (optional)
+# colorama==0.4.6
